@@ -1,0 +1,696 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Prana &amp; Earth — Mindful Yoga &amp; Breathwork Sanctuary</title>
+  <meta name="description" content="A sunlit yoga and breathwork sanctuary offering Vinyasa Flow, Hatha alignment, Yin &amp; Sound Healing, and guided Pranayama for every body." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;0,700;1,400;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to content</a>
+
+  <!-- Sticky Navigation -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Prana and Earth Home">
+        <svg class="brand-mark" width="32" height="32" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+          <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.3" />
+          <path d="M18 7.5C21.5 12 23 15.8 23 19.5C23 22.8 20.8 25.5 18 25.5C15.2 25.5 13 22.8 13 19.5C13 15.8 14.5 12 18 7.5Z" stroke="currentColor" stroke-width="1.3" />
+          <path d="M9.5 22.5C12.5 20.5 15.3 21.8 18 25.5C20.7 21.8 23.5 20.5 26.5 22.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+        </svg>
+        <span class="brand-text">
+          <span class="brand-name">Prana &amp; Earth</span>
+          <span class="brand-tag">Yoga Sanctuary</span>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#classes">Classes</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#pricing">Memberships</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-primary btn-sm" data-open-booking="14-Day Intro Pass — $29">
+          Book a Class
+        </button>
+        <button
+          type="button"
+          class="mobile-menu-btn"
+          id="mobile-menu-toggle"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#philosophy">Philosophy</a>
+        <a href="#classes">Classes</a>
+        <a href="#schedule">Schedule</a>
+        <a href="#teachers">Teachers</a>
+        <a href="#pricing">Memberships</a>
+        <a href="#faq">FAQ</a>
+        <button type="button" class="btn btn-primary btn-block" data-open-booking="14-Day Intro Pass — $29">
+          Book Intro Pass
+        </button>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <div class="eyebrow-pill">
+            <span class="dot" aria-hidden="true"></span>
+            Sunlit Studio · Small Groups (Max 14 Mats)
+          </div>
+          <h1 class="hero-title">
+            Return to stillness, <em>one breath</em> at a time.
+          </h1>
+          <p class="hero-subtitle">
+            An unhurried sanctuary for Vinyasa flow, grounded Hatha alignment, candlelit Yin, and guided breathwork. Designed to restore nervous-system calm and steady strength for every body.
+          </p>
+
+          <div class="hero-cta-row">
+            <button type="button" class="btn btn-primary btn-lg" data-open-booking="14-Day Intro Pass — $29">
+              Start 14-Day Intro · $29
+            </button>
+            <a href="#schedule" class="btn btn-outline btn-lg">
+              View Weekly Schedule
+            </a>
+          </div>
+
+          <dl class="hero-metrics">
+            <div class="metric">
+              <dt>Weekly Sessions</dt>
+              <dd>24+ Live Classes</dd>
+            </div>
+            <div class="metric">
+              <dt>Studio Props</dt>
+              <dd>Organic Cork &amp; Linen</dd>
+            </div>
+            <div class="metric">
+              <dt>All Levels</dt>
+              <dd>Beginner Friendly</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-visual">
+          <figure class="hero-image-frame">
+            <img
+              src="assets/hero-studio.jpg"
+              alt="Sunlit minimalist yoga studio with hardwood floors, linen curtains, terracotta plants, and a practitioner in morning meditation"
+              width="720"
+              height="860"
+            />
+          </figure>
+          <div class="floating-session-card">
+            <div class="floating-label">Next in Sun Room</div>
+            <div class="floating-title">Candlelit Yin &amp; Sound Bath</div>
+            <div class="floating-meta">Today · 6:00 PM · 4 mats left</div>
+            <button
+              type="button"
+              class="floating-action"
+              data-open-booking="Candlelit Yin & Sound Bath — Today 6:00 PM"
+            >
+              Reserve Mat →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Philosophy & Interactive Breath Guide -->
+    <section class="section section-tinted" id="philosophy">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">Our Philosophy</span>
+          <h2 class="section-title">Practice shaped by rhythm, not rush</h2>
+          <p class="section-lead">
+            Every class begins with five minutes of quiet arrival and ends with unhurried Savasana, herbal tea, and space to integrate.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 3v18M5 12c0-3.87 3.13-7 7-7s7 3.13 7 7-3.13 7-7 7-7-3.13-7-7Z" />
+              </svg>
+            </div>
+            <h3>Rooted Alignment</h3>
+            <p>
+              Thoughtful verbal cues and supportive cork blocks help you build sustainable joint mobility and strength without forcing shapes.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M4 14c2.5-3 5.5-3 8 0s5.5 3 8 0M4 9c2.5-3 5.5-3 8 0s5.5 3 8 0" stroke-linecap="round" />
+              </svg>
+            </div>
+            <h3>Breath-Led Pace</h3>
+            <p>
+              Movement follows the natural tide of your breath, shifting your nervous system from constant doing into grounded presence.
+            </p>
+          </article>
+
+          <article class="pillar-card">
+            <div class="pillar-icon" aria-hidden="true">
+              <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                <path d="M12 21c4.5-3.2 7-6.8 7-10.5A7 7 0 0 0 5 10.5C5 14.2 7.5 17.8 12 21Z" />
+              </svg>
+            </div>
+            <h3>Quiet Sanctuary</h3>
+            <p>
+              Phone-free studio floors, warm limewash walls, and small 14-mat classes create room to breathe without crowded mirrors.
+            </p>
+          </article>
+        </div>
+
+        <!-- Interactive 4-4-6 Calming Breath Widget -->
+        <div class="breath-widget" aria-label="Interactive guided breathing exercise">
+          <div class="breath-copy">
+            <span class="section-kicker">Take a Moment Now</span>
+            <h3>4–4–6 Calming Breath Pacer</h3>
+            <p>
+              Before choosing a class, take three slow cycles with our guided cadence: inhale softly for 4 seconds, hold gently for 4, and exhale completely for 6.
+            </p>
+            <div class="breath-controls">
+              <button type="button" class="btn btn-primary" id="breath-toggle">
+                Begin Breath Practice
+              </button>
+              <span class="breath-cycles" id="breath-cycles">Cycles completed: 0</span>
+            </div>
+          </div>
+
+          <div class="breath-visual">
+            <div class="breath-ring" id="breath-ring">
+              <div class="breath-halo" aria-hidden="true"></div>
+              <div class="breath-core">
+                <span class="breath-phase" id="breath-phase">Ready</span>
+                <span class="breath-timer" id="breath-timer">4 · 4 · 6</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Signature Classes -->
+    <section class="section" id="classes">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-kicker">Signature Offerings</span>
+            <h2 class="section-title">Classes for every energy &amp; season</h2>
+          </div>
+          <div class="filter-pills" role="tablist" aria-label="Filter classes by style">
+            <button type="button" class="pill active" data-class-filter="all" role="tab" aria-selected="true">All Styles</button>
+            <button type="button" class="pill" data-class-filter="flow" role="tab" aria-selected="false">Dynamic Flow</button>
+            <button type="button" class="pill" data-class-filter="restorative" role="tab" aria-selected="false">Restorative</button>
+            <button type="button" class="pill" data-class-filter="breath" role="tab" aria-selected="false">Breath &amp; Stillness</button>
+          </div>
+        </div>
+
+        <div class="classes-grid" id="classes-grid">
+          <article class="class-card" data-category="flow">
+            <div class="class-media">
+              <img src="assets/class-vinyasa.jpg" alt="Practitioner flowing gracefully in Warrior II on a cork yoga mat" loading="lazy" />
+              <span class="class-badge">Dynamic Flow</span>
+            </div>
+            <div class="class-body">
+              <div class="class-meta">
+                <span>60 min</span>
+                <span>·</span>
+                <span>All Levels</span>
+                <span>·</span>
+                <span>Gentle Warmth 25°C</span>
+              </div>
+              <h3>Sunrise Vinyasa Flow</h3>
+              <p>
+                Fluid, breath-synchronized sequences that awaken the spine, build core warmth, and invite creative transitions with accessible modifications.
+              </p>
+              <button type="button" class="text-btn" data-open-booking="Sunrise Vinyasa Flow">
+                Reserve this class →
+              </button>
+            </div>
+          </article>
+
+          <article class="class-card" data-category="flow">
+            <div class="class-media">
+              <img src="assets/class-hatha.jpg" alt="Practitioner holding Tree Pose with serene alignment in sunlit studio" loading="lazy" />
+              <span class="class-badge">Foundations</span>
+            </div>
+            <div class="class-body">
+              <div class="class-meta">
+                <span>60 min</span>
+                <span>·</span>
+                <span>Beginner Friendly</span>
+                <span>·</span>
+                <span>Unheated</span>
+              </div>
+              <h3>Grounded Hatha &amp; Alignment</h3>
+              <p>
+                Unhurried standing and seated postures held for 5–8 breaths to cultivate balance, joint stability, and deeper body awareness.
+              </p>
+              <button type="button" class="text-btn" data-open-booking="Grounded Hatha & Alignment">
+                Reserve this class →
+              </button>
+            </div>
+          </article>
+
+          <article class="class-card" data-category="restorative">
+            <div class="class-media">
+              <img src="assets/class-yin.jpg" alt="Woven bolster, folded blanket, tea cup, and brass singing bowl in golden evening light" loading="lazy" />
+              <span class="class-badge">Restorative</span>
+            </div>
+            <div class="class-body">
+              <div class="class-meta">
+                <span>75 min</span>
+                <span>·</span>
+                <span>Gentle</span>
+                <span>·</span>
+                <span>Bolsters &amp; Sound</span>
+              </div>
+              <h3>Candlelit Yin &amp; Sound Bath</h3>
+              <p>
+                Long-held floor postures supported by organic bolsters and wool blankets, closed with resonant Himalayan singing bowls.
+              </p>
+              <button type="button" class="text-btn" data-open-booking="Candlelit Yin & Sound Bath">
+                Reserve this class →
+              </button>
+            </div>
+          </article>
+
+          <article class="class-card" data-category="breath">
+            <div class="class-media">
+              <img src="assets/hero-studio.jpg" alt="Quiet sunlit studio meditation corner with cork mats and natural plants" loading="lazy" />
+              <span class="class-badge">Breath &amp; Stillness</span>
+            </div>
+            <div class="class-body">
+              <div class="class-meta">
+                <span>45 min</span>
+                <span>·</span>
+                <span>All Levels</span>
+                <span>·</span>
+                <span>Seated Practice</span>
+              </div>
+              <h3>Morning Pranayama &amp; Meditation</h3>
+              <p>
+                Classical breathing techniques including Nadi Shodhana and gentle breath retention paired with guided mindfulness to clear mental fog.
+              </p>
+              <button type="button" class="text-btn" data-open-booking="Morning Pranayama & Meditation">
+                Reserve this class →
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Weekly Schedule -->
+    <section class="section section-tinted" id="schedule">
+      <div class="container">
+        <div class="section-header split">
+          <div>
+            <span class="section-kicker">Weekly Timetable</span>
+            <h2 class="section-title">Reserve your mat on the schedule</h2>
+          </div>
+          <div class="schedule-style-select">
+            <label for="schedule-style-filter" class="sr-only">Filter schedule by style</label>
+            <select id="schedule-style-filter">
+              <option value="all">All Class Styles</option>
+              <option value="flow">Dynamic Flow &amp; Hatha</option>
+              <option value="restorative">Restorative &amp; Yin</option>
+              <option value="breath">Breath &amp; Meditation</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="day-tabs" id="day-tabs" role="tablist" aria-label="Select day of the week">
+          <button type="button" class="day-tab active" data-day="Mon" role="tab" aria-selected="true">Mon</button>
+          <button type="button" class="day-tab" data-day="Tue" role="tab" aria-selected="false">Tue</button>
+          <button type="button" class="day-tab" data-day="Wed" role="tab" aria-selected="false">Wed</button>
+          <button type="button" class="day-tab" data-day="Thu" role="tab" aria-selected="false">Thu</button>
+          <button type="button" class="day-tab" data-day="Fri" role="tab" aria-selected="false">Fri</button>
+          <button type="button" class="day-tab" data-day="Sat" role="tab" aria-selected="false">Sat</button>
+          <button type="button" class="day-tab" data-day="Sun" role="tab" aria-selected="false">Sun</button>
+        </div>
+
+        <div class="schedule-list" id="schedule-list" aria-live="polite">
+          <!-- Populated dynamically by app.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Teachers -->
+    <section class="section" id="teachers">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">Guiding Voices</span>
+          <h2 class="section-title">Teachers rooted in patience &amp; craft</h2>
+          <p class="section-lead">
+            Our instructors bring decades of combined study in classical Hatha, somatic movement, and breath-led therapeutics.
+          </p>
+        </div>
+
+        <div class="teachers-grid">
+          <article class="teacher-card">
+            <div class="teacher-photo">
+              <img src="assets/instructor-1.jpg" alt="Portrait of Gomathi Nair seated in a bright sunlit yoga studio" loading="lazy" />
+            </div>
+            <div class="teacher-info">
+              <span class="teacher-role">Founder · Vinyasa &amp; Pranayama</span>
+              <h3>Gomathi Nair</h3>
+              <p>
+                Trained in Mysore and somatic anatomy, Gomathi blends lyrical, breath-paced sequencing with quiet meditative clarity.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-photo">
+              <img src="assets/instructor-2.jpg" alt="Portrait of Arjun Dev in an oatmeal linen shirt inside a warm wooden studio" loading="lazy" />
+            </div>
+            <div class="teacher-info">
+              <span class="teacher-role">Hatha Alignment &amp; Mobility</span>
+              <h3>Arjun Dev</h3>
+              <p>
+                Specializing in functional joint longevity and beginner foundations, Arjun makes nuanced alignment intuitive and welcoming.
+              </p>
+            </div>
+          </article>
+
+          <article class="teacher-card">
+            <div class="teacher-photo">
+              <img src="assets/instructor-3.jpg" alt="Portrait of Elena Vance holding a brass singing bowl in sage linen" loading="lazy" />
+            </div>
+            <div class="teacher-info">
+              <span class="teacher-role">Yin Yoga &amp; Sound Healing</span>
+              <h3>Elena Vance</h3>
+              <p>
+                Elena weaves fascia-releasing Yin holds with live acoustic overtones to guide busy minds toward deep restorative sleep.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Memberships & Pricing -->
+    <section class="section section-tinted" id="pricing">
+      <div class="container">
+        <div class="section-header center">
+          <span class="section-kicker">Memberships &amp; Passes</span>
+          <h2 class="section-title">Simple, unhurried pricing</h2>
+          <p class="section-lead">
+            Every pass includes organic cork mat use, linen bolsters, filtered herbal tea, and zero hidden contract fees.
+          </p>
+        </div>
+
+        <div class="pricing-grid">
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <span class="pricing-label">New to the Studio</span>
+              <h3>14-Day Intro Sanctuary</h3>
+              <div class="pricing-price">
+                <span class="amount">$29</span>
+                <span class="period">/ 2 weeks</span>
+              </div>
+              <p>Experience all four class styles and meet our teachers at your own pace.</p>
+            </div>
+            <ul class="pricing-features">
+              <li>Unlimited classes for 14 consecutive days</li>
+              <li>Complimentary cork mat &amp; towel service</li>
+              <li>1-on-1 posture check-in after class</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-booking="14-Day Intro Pass — $29">
+              Choose Intro Pass
+            </button>
+          </article>
+
+          <article class="pricing-card featured">
+            <div class="popular-tag">Most Loved</div>
+            <div class="pricing-head">
+              <span class="pricing-label">Dedicated Practice</span>
+              <h3>Unlimited Monthly</h3>
+              <div class="pricing-price">
+                <span class="amount">$135</span>
+                <span class="period">/ month</span>
+              </div>
+              <p>Make movement and stillness part of your steady weekly rhythm.</p>
+            </div>
+            <ul class="pricing-features">
+              <li>Unlimited studio &amp; breathwork sessions</li>
+              <li>2 complimentary guest passes every month</li>
+              <li>15% off weekend sound baths &amp; workshops</li>
+              <li>Pause or cancel anytime with 7 days' notice</li>
+            </ul>
+            <button type="button" class="btn btn-primary btn-block" data-open-booking="Unlimited Monthly Membership — $135/mo">
+              Start Membership
+            </button>
+          </article>
+
+          <article class="pricing-card">
+            <div class="pricing-head">
+              <span class="pricing-label">Flexible Rhythm</span>
+              <h3>5-Class Flex Pack</h3>
+              <div class="pricing-price">
+                <span class="amount">$85</span>
+                <span class="period">/ 5 classes ($17 each)</span>
+              </div>
+              <p>Ideal for travelers or pairing studio yoga with outdoor training.</p>
+            </div>
+            <ul class="pricing-features">
+              <li>Valid for 3 months from first visit</li>
+              <li>Shareable with one partner or friend</li>
+              <li>Single drop-in also available for $22</li>
+            </ul>
+            <button type="button" class="btn btn-outline btn-block" data-open-booking="5-Class Flex Pack — $85">
+              Select 5-Class Pack
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reflections & FAQ -->
+    <section class="section" id="faq">
+      <div class="container faq-layout">
+        <div class="reflections-col">
+          <span class="section-kicker">Community Reflections</span>
+          <h2 class="section-title">What students feel after stepping off the mat</h2>
+
+          <blockquote class="quote-card">
+            <p>
+              “The first studio where I never feel rushed or compared. Leaving Thursday night Yin feels like waking up from a quiet weekend away.”
+            </p>
+            <footer>— Maya Krishnan, Member since 2023</footer>
+          </blockquote>
+
+          <blockquote class="quote-card">
+            <p>
+              “I joined with stiff shoulders and zero flexibility. Arjun’s Hatha alignment classes completely transformed my posture and sleep.”
+            </p>
+            <footer>— Daniel Okafor, Member since 2024</footer>
+          </blockquote>
+        </div>
+
+        <div class="accordion-col">
+          <span class="section-kicker">Helpful Answers</span>
+          <h2 class="section-title">Before your first visit</h2>
+
+          <div class="faq-list" id="faq-list">
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="true">
+                <span>I’m a complete beginner and not flexible—can I join?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel">
+                <p>
+                  Yes, wholeheartedly. Yoga is not a performance of flexibility—it is a practice of listening to your breath. Start with Grounded Hatha or Candlelit Yin, where props and gentle variations are offered throughout.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What should I bring to class?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>
+                  Just comfortable, breathable clothing and a reusable water bottle. We provide sanitized organic cork mats, cotton bolsters, wool blankets, and cork blocks free of charge.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>How early should I arrive?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>
+                  Doors open 20 minutes before each class. Arriving 10–15 minutes early gives you time to sip warm ginger-tulsi tea, settle onto your mat, and share any injuries with your teacher.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button type="button" class="faq-trigger" aria-expanded="false">
+                <span>What is your reservation cancellation policy?</span>
+                <span class="faq-plus" aria-hidden="true"></span>
+              </button>
+              <div class="faq-panel" hidden>
+                <p>
+                  You can reschedule or cancel up to 4 hours before class start with zero penalty so another student on the waitlist can step in.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer & Newsletter -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="#top" class="brand brand-light">
+          <svg class="brand-mark" width="30" height="30" viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <circle cx="18" cy="18" r="16.5" stroke="currentColor" stroke-width="1.3" />
+            <path d="M18 7.5C21.5 12 23 15.8 23 19.5C23 22.8 20.8 25.5 18 25.5C15.2 25.5 13 22.8 13 19.5C13 15.8 14.5 12 18 7.5Z" stroke="currentColor" stroke-width="1.3" />
+            <path d="M9.5 22.5C12.5 20.5 15.3 21.8 18 25.5C20.7 21.8 23.5 20.5 26.5 22.5" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" />
+          </svg>
+          <span class="brand-text">
+            <span class="brand-name">Prana &amp; Earth</span>
+            <span class="brand-tag">Yoga Sanctuary</span>
+          </span>
+        </a>
+        <p class="footer-desc">
+          42 Lotus Grove, Suite 2B · Quiet Quarter<br />
+          Open Daily: 6:30 AM – 8:30 PM<br />
+          hello@pranaandearth.studio · (555) 234-8910
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Studio</h4>
+        <ul>
+          <li><a href="#philosophy">Philosophy</a></li>
+          <li><a href="#classes">Signature Classes</a></li>
+          <li><a href="#schedule">Weekly Schedule</a></li>
+          <li><a href="#teachers">Teachers</a></li>
+          <li><a href="#pricing">Memberships</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-newsletter">
+        <h4>Sunday Sanctuary Notes</h4>
+        <p>A gentle weekly letter with seasonal breath practices and upcoming full-moon sound baths.</p>
+        <form class="newsletter-form" id="newsletter-form">
+          <label for="newsletter-email" class="sr-only">Email address</label>
+          <input type="email" id="newsletter-email" placeholder="you@example.com" required />
+          <button type="submit" class="btn btn-accent">Subscribe</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <p>© <span id="current-year"></span> Prana &amp; Earth Yoga Sanctuary. Breathe deeply.</p>
+      <p>Small-group practice · Sustainably crafted space</p>
+    </div>
+  </footer>
+
+  <!-- Reservation Modal -->
+  <div class="modal-backdrop" id="booking-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="modal-close" aria-label="Close reservation modal">×</button>
+
+      <div id="booking-form-view">
+        <span class="section-kicker">Reserve Your Mat</span>
+        <h2 id="modal-title">Book your sanctuary visit</h2>
+        <p class="modal-subtitle">No prepayment required at booking—pay comfortably at the studio or apply your pass.</p>
+
+        <form id="booking-form" class="booking-form">
+          <div class="form-group">
+            <label for="booking-selection">Selected Class or Pass</label>
+            <input type="text" id="booking-selection" name="selection" required />
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-name">Full Name</label>
+              <input type="text" id="booking-name" name="name" placeholder="Gomathi Nair" required />
+            </div>
+            <div class="form-group">
+              <label for="booking-email">Email Address</label>
+              <input type="email" id="booking-email" name="email" placeholder="name@example.com" required />
+            </div>
+          </div>
+
+          <div class="form-row">
+            <div class="form-group">
+              <label for="booking-level">Experience Level</label>
+              <select id="booking-level" name="level">
+                <option value="Beginner">First-time / Beginner</option>
+                <option value="Intermediate">Regular Practitioner</option>
+                <option value="Experienced">Deepening Practice</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="booking-mat">Cork Mat Rental</label>
+              <select id="booking-mat" name="mat">
+                <option value="Provide studio cork mat">Provide studio cork mat (Free)</option>
+                <option value="Bringing my own mat">I’ll bring my own mat</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="booking-notes">Injuries or intentions (optional)</label>
+            <textarea id="booking-notes" name="notes" rows="2" placeholder="E.g., gentle on wrists, looking for deeper rest..."></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary btn-block btn-lg">Confirm Reservation</button>
+        </form>
+      </div>
+
+      <div id="booking-success-view" class="booking-success" hidden>
+        <div class="success-badge" aria-hidden="true">✓</div>
+        <h2>Your mat is reserved</h2>
+        <p id="booking-confirmation-text"></p>
+        <p class="success-note">Please arrive 10 minutes early for warm herbal tea and settling in.</p>
+        <button type="button" class="btn btn-primary" id="booking-done-btn">Return to Studio</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
