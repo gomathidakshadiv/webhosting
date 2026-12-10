@@ -1,0 +1,16 @@
+{
+  "name": "prana-earth-yoga-backend",
+  "version": "1.0.0",
+  "description": "Node.js + Express.js backend for Prana & Earth Yoga Sanctuary",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "test": "node --test tests/api.test.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  }
+}
