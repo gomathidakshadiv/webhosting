@@ -2,7 +2,7 @@ const express = require("express");
 const cors = require("cors");
 const path = require("path");
 
-const { createStore } = require("./store/db");
+const { createRepository } = require("./store/repository");
 const { createStudioRouter } = require("./routes/studio");
 const { createScheduleRouter } = require("./routes/schedule");
 const { createBookingsRouter } = require("./routes/bookings");
@@ -10,9 +10,9 @@ const { createNewsletterRouter } = require("./routes/newsletter");
 const { createWellnessRouter } = require("./routes/wellness");
 const { notFoundHandler, errorHandler } = require("./middleware/errorHandler");
 
-function createApp({ dataFile, staticDir } = {}) {
+function createApp({ dataFile, databaseUrl, staticDir } = {}) {
   const app = express();
-  const store = createStore(dataFile);
+  const repo = createRepository({ dataFile, databaseUrl });
   const resolvedStaticDir = staticDir || path.join(__dirname, "..", "..");
 
   app.use(cors());
@@ -23,16 +23,17 @@ function createApp({ dataFile, staticDir } = {}) {
     res.json({
       ok: true,
       service: "prana-earth-yoga-backend",
+      storageMode: repo.mode,
       timestamp: new Date().toISOString()
     });
   });
 
   // API Routes
-  app.use("/api/studio", createStudioRouter(store));
-  app.use("/api/schedule", createScheduleRouter(store));
-  app.use("/api/bookings", createBookingsRouter(store));
-  app.use("/api/newsletter", createNewsletterRouter(store));
-  app.use("/api/wellness", createWellnessRouter(store));
+  app.use("/api/studio", createStudioRouter(repo));
+  app.use("/api/schedule", createScheduleRouter(repo));
+  app.use("/api/bookings", createBookingsRouter(repo));
+  app.use("/api/newsletter", createNewsletterRouter(repo));
+  app.use("/api/wellness", createWellnessRouter(repo));
 
   // Serve Yoga Sanctuary frontend files
   app.use(express.static(resolvedStaticDir));
@@ -45,7 +46,7 @@ function createApp({ dataFile, staticDir } = {}) {
   app.use(notFoundHandler);
   app.use(errorHandler);
 
-  return { app, store };
+  return { app, repo };
 }
 
 module.exports = { createApp };

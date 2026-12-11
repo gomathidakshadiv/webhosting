@@ -1,22 +1,20 @@
 const express = require("express");
-const crypto = require("crypto");
 const { isValidEmail, cleanString, HttpError } = require("../middleware/validate");
 
-function createBookingsRouter(store) {
+function createBookingsRouter(repo) {
   const router = express.Router();
 
-  // List bookings (optionally filtered by email)
-  router.get("/", (req, res) => {
-    const emailFilter = cleanString(req.query.email || "", 120).toLowerCase();
-    const data = store.read();
-    const bookings = emailFilter
-      ? data.bookings.filter((b) => b.email.toLowerCase() === emailFilter)
-      : data.bookings;
-    res.json({ ok: true, count: bookings.length, bookings });
+  router.get("/", async (req, res, next) => {
+    try {
+      const emailFilter = cleanString(req.query.email || "", 120).toLowerCase();
+      const bookings = await repo.listBookings(emailFilter);
+      res.json({ ok: true, count: bookings.length, bookings });
+    } catch (err) {
+      next(err);
+    }
   });
 
-  // Create a class or pass reservation
-  router.post("/", (req, res, next) => {
+  router.post("/", async (req, res, next) => {
     try {
       const selection = cleanString(req.body.selection, 160);
       const name = cleanString(req.body.name, 100);
@@ -36,92 +34,36 @@ function createBookingsRouter(store) {
         throw new HttpError(400, "Please provide a valid email address.");
       }
 
-      let createdBooking = null;
-      let updatedSession = null;
-
-      store.update((data) => {
-        if (sessionId) {
-          const session = data.schedule.find((s) => s.id === sessionId);
-          if (!session) {
-            throw new HttpError(404, `Session '${sessionId}' was not found.`);
-          }
-          if (session.spots <= 0) {
-            throw new HttpError(409, `Sorry, '${session.title}' (${session.day} ${session.time}) is currently full.`);
-          }
-          const duplicate = data.bookings.find(
-            (b) => b.sessionId === sessionId && b.email === email && b.status === "confirmed"
-          );
-          if (duplicate) {
-            throw new HttpError(409, "You already have a confirmed reservation for this session.");
-          }
-
-          session.spots -= 1;
-          updatedSession = { ...session };
-        }
-
-        createdBooking = {
-          id: `bk_${crypto.randomUUID().slice(0, 8)}`,
-          sessionId,
-          selection,
-          name,
-          email,
-          level,
-          mat,
-          notes,
-          status: "confirmed",
-          createdAt: new Date().toISOString()
-        };
-
-        data.bookings.unshift(createdBooking);
-        return data;
+      const { booking, session } = await repo.createBooking({
+        sessionId,
+        selection,
+        name,
+        email,
+        level,
+        mat,
+        notes
       });
 
       return res.status(201).json({
         ok: true,
         message: "Reservation confirmed.",
-        booking: createdBooking,
-        session: updatedSession
+        booking,
+        session
       });
     } catch (err) {
       return next(err);
     }
   });
 
-  // Cancel a reservation and restore spot if tied to a schedule session
-  router.delete("/:id", (req, res, next) => {
+  router.delete("/:id", async (req, res, next) => {
     try {
       const bookingId = cleanString(req.params.id, 60);
-      let cancelledBooking = null;
-      let restoredSession = null;
-
-      store.update((data) => {
-        const booking = data.bookings.find((b) => b.id === bookingId);
-        if (!booking) {
-          throw new HttpError(404, `Booking '${bookingId}' not found.`);
-        }
-        if (booking.status === "cancelled") {
-          throw new HttpError(409, "This reservation is already cancelled.");
-        }
-
-        booking.status = "cancelled";
-        booking.cancelledAt = new Date().toISOString();
-        cancelledBooking = { ...booking };
-
-        if (booking.sessionId) {
-          const session = data.schedule.find((s) => s.id === booking.sessionId);
-          if (session && session.spots < (session.capacity || 14)) {
-            session.spots += 1;
-            restoredSession = { ...session };
-          }
-        }
-        return data;
-      });
-
+      const { booking, session } = await repo.cancelBooking(bookingId);
       return res.json({
         ok: true,
         message: "Reservation cancelled.",
-        booking: cancelledBooking,
-        session: restoredSession
+        booking,
+        session
       });
     } catch (err) {
       return next(err);
