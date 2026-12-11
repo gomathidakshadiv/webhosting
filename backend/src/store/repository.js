@@ -43,7 +43,13 @@ function createPostgresRepository(databaseUrl) {
     connectionString: databaseUrl,
     ssl: { rejectUnauthorized: false },
     max: 10,
-    idleTimeoutMillis: 30000
+    idleTimeoutMillis: 20000,
+    connectionTimeoutMillis: 10000,
+    keepAlive: true
+  });
+
+  pool.on("error", (err) => {
+    console.error("[Postgres Pool Error]", err.message);
   });
 
   let seededPromise = null;
